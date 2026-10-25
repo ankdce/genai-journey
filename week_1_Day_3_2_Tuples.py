@@ -1,0 +1,5 @@
+screen_size = (1920, 1080,234)
+print(type(screen_size))
+print(f"Screen Width: {screen_size[0]}")
+print(f"Screen Height: {screen_size[1]}")
+print(f"Screen Depth: {screen_size[2]}")
