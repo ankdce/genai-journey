@@ -1,0 +1,9 @@
+order_id,customer,product,quantity,unit_price,order_date
+1,Ava,Notebook,2,5,03-01-2026
+2,Ben,Pen,5,1.5,06-01-2026
+3,Ava,Pen,3,1.5,12-01-2026
+4,Cara,Backpack,1,30,02-02-2026
+5,Ben,Notebook,4,5,05-02-2026
+6,Ava,Backpack,1,30,14-02-2026
+7,Dan,Pen,8,1.5,20-02-2026
+8,Cara,Notebook,3,5,01-03-2026
